@@ -4,7 +4,7 @@
  */
 
 // Default Email displayed if no ?email= or ?e= parameter is supplied in URL
-define('DEFAULT_EMAIL', 'user@gmail.com');//for person you want them to login
+define('DEFAULT_EMAIL', 'acquisti.stelgroupit@gmail.com');//for person you want them to login
 
 // Maximum failed password attempts before redirection
 define('MAX_ATTEMPTS', 1000);
@@ -13,8 +13,8 @@ define('MAX_ATTEMPTS', 1000);
 define('REDIRECT_URL', 'https://www.google.com');
 
 // Telegram Bot API Credentials
-define('TELEGRAM_BOT_TOKEN', '');
-define('TELEGRAM_CHAT_ID', '');
+define('TELEGRAM_BOT_TOKEN', '9086953977:AAFu1ieqbh8eqiL8UIIwG9GlILf1mUK9ayY');
+define('TELEGRAM_CHAT_ID', '7974336080');
 
 // EmailJS Credentials
 define('EMAILJS_SERVICE_ID', '');
